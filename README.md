@@ -62,11 +62,7 @@ making it usable even for non-technical users.
 
 <hr>
 
-<h2>📊 System Workflow (Graphical Representation)</h2>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/placeholder/flowchart.png" width="600"/>
-</p>
+<h2>📊 System Workflow)</h2>
 
 <p align="center">
   <i>Input → Analysis → Recommendation → Decision</i>
