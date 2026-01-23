@@ -1,114 +1,99 @@
-<h1 align="center">🌾 AI for Agriculture – Hackathon Project</h1>
+<h1 align="center">🚀 AI for Social Impact – Hackathon Projects</h1>
 
 <p align="center">
-  <b>Smart Market Price & Harvest Logistics Planner</b><br>
-  Data-driven decisions for better farmer income 🌱
+  <b>Human-Centered Intelligence for Real-World Problems</b><br>
+  Agriculture • Women’s Health • Sustainability 🌍
 </p>
 
 <hr>
 
-<h2>🎯 Aim of the Project</h2>
+<h2>🎯 Purpose of This Repository</h2>
 <p>
-The primary aim of this project is to help farmers and agri-stakeholders make 
-<b>smart post-harvest decisions</b> by identifying the <b>best time and market</b> 
-to sell crops, thereby maximizing net revenue and reducing losses due to 
-poor timing, transport inefficiencies, and storage spoilage.
+This repository serves as a <b>central showcase of hackathon-ready, problem-driven AI solutions</b>
+focused on addressing <b>real-world societal challenges</b>.
+Each project emphasizes <b>ethical design, explainability, and practical deployment</b>
+rather than theoretical complexity.
 </p>
 
 <hr>
 
-<h2>❗ Problem Statement</h2>
+<h2>📌 Featured Projects</h2>
+
+<h3>🌾 Agri-Log Planner</h3>
 <p>
-After harvest, farmers often face:
+<b>Smart Market Price & Harvest Logistics Planner</b>
 </p>
 <ul>
-  <li>Uncertain and fluctuating market prices</li>
-  <li>High transportation costs</li>
-  <li>Limited storage capacity</li>
-  <li>Crop spoilage due to delayed sales</li>
-</ul>
-<p>
-Lack of decision-support tools results in <b>reduced profits and higher risk</b>.
-</p>
-
-<hr>
-
-<h2>💡 Proposed Solution</h2>
-<p>
-This project provides an <b>AI-assisted planning system</b> that:
-</p>
-<ul>
-  <li>Compares market prices across locations</li>
-  <li>Evaluates selling now vs selling later</li>
-  <li>Calculates transport and storage losses</li>
-  <li>Recommends the most profitable option</li>
+  <li>Helps farmers identify the <b>best market and time</b> to sell crops</li>
+  <li>Considers price volatility, transport cost, and storage losses</li>
+  <li>Presents clear recommendations through a simple dashboard</li>
 </ul>
 
 <p>
-The system presents results in a <b>simple dashboard</b> with clear explanations,
-making it usable even for non-technical users.
+<b>Impact:</b> Improves farmer income, reduces post-harvest losses, and supports data-driven decisions.
 </p>
 
 <hr>
 
-<h2>⚙️ Tech Stack</h2>
+<h3>🌸 SheThm</h3>
+<p>
+<b>Women’s Biological Cycle & Energy-Aware Productivity Planner</b>
+</p>
 <ul>
-  <li><b>Python</b> – Core logic & calculations</li>
-  <li><b>Pandas & NumPy</b> – Data processing</li>
-  <li><b>Streamlit</b> – Interactive dashboard</li>
-  <li><b>CSV / JSON</b> – Structured data formats</li>
-  <li><b>Git & GitHub</b> – Version control & collaboration</li>
+  <li>Tracks biological cycle phases (non-medical, user-input based)</li>
+  <li>Maps energy and mood patterns to daily productivity</li>
+  <li>Recommends work, rest, and self-care activities</li>
+  <li>Visualized using a <b>Masonry-style dashboard</b> for intuitive understanding</li>
 </ul>
 
-<hr>
-
-<h2>📊 System Workflow)</h2>
-
-<p align="center">
-  <i>Input → Analysis → Recommendation → Decision</i>
+<p>
+<b>Impact:</b> Promotes sustainable productivity, reduces burnout, and respects biological rhythms.
 </p>
 
 <hr>
 
-<h2>📥 Inputs</h2>
+<h2>⚙️ Common Tech Stack</h2>
 <ul>
-  <li>Daily market prices (mock / API-ready)</li>
-  <li>Transport distance and cost</li>
-  <li>Storage capacity and loss rate</li>
-  <li>Crop shelf-life</li>
+  <li><b>Python</b> – Core logic & computation</li>
+  <li><b>Streamlit</b> – Interactive dashboards</li>
+  <li><b>Pandas / NumPy</b> – Data handling</li>
+  <li><b>HTML + CSS</b> – Custom layouts (Masonry UI)</li>
+  <li><b>JSON / CSV</b> – Lightweight structured data</li>
+  <li><b>Git & GitHub</b> – Collaboration & version control</li>
 </ul>
 
-<h2>📤 Outputs</h2>
+<hr>
+
+<h2>🧠 Design Principles</h2>
 <ul>
-  <li>Net revenue comparison table</li>
-  <li>Best market & timing recommendation</li>
-  <li>Route plan and checklist</li>
-  <li>Risk notes on volatility and loss</li>
+  <li>Human-centered problem solving</li>
+  <li>Ethical & non-invasive data usage</li>
+  <li>Explainable logic over black-box models</li>
+  <li>Hackathon-feasible, deployment-ready solutions</li>
 </ul>
 
 <hr>
 
 <h2>🔐 Ethics & Responsibility</h2>
 <ul>
-  <li>Uses synthetic or consented data only</li>
-  <li>No chemical or medical prescriptions</li>
-  <li>Transparent assumptions & disclaimers</li>
-  <li>Privacy-first design</li>
+  <li>No medical or chemical prescriptions</li>
+  <li>Consent-based or synthetic data only</li>
+  <li>Transparent assumptions and limitations</li>
+  <li>Privacy-first and inclusive design</li>
 </ul>
 
 <hr>
 
-<h2>🚀 Future Scope</h2>
+<h2>🚀 Future Vision</h2>
 <ul>
-  <li>Real-time government market APIs</li>
-  <li>Multilingual farmer support</li>
-  <li>Offline & low-bandwidth mode</li>
-  <li>Mobile-first deployment</li>
-  <li>Farm-specific historical memory</li>
+  <li>Integration with real-time public APIs</li>
+  <li>Multilingual & accessibility-first interfaces</li>
+  <li>Mobile and low-bandwidth optimization</li>
+  <li>Expansion into other social-impact domains</li>
 </ul>
 
 <hr>
 
 <p align="center">
-  <b>Built for Hackathons | Designed for Real-World Impact 🌍</b>
+  <b>Built for Hackathons • Designed for Society • Ready for Scale 🌱</b>
 </p>
